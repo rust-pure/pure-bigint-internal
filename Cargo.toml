@@ -1,0 +1,17 @@
+[package]
+name = "pure-bigint-internal"
+version = "1.149.0"
+edition = "2021"
+description = "Precomputed lookup tables and backend routines for `pure-bigint`."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/rust-pure/pure-bigint-internal"
+keywords = ["bigint", "lookup-table", "backend"]
+categories = ["mathematics"]
+
+# Deliberately minimal: no `zip` / `flate2` -- the tables are stored in the
+# archive format we decompress by hand in `_decompose`.
+[dependencies]
+
+[target.'cfg(unix)'.dependencies]
+
+[target.'cfg(windows)'.dependencies]
